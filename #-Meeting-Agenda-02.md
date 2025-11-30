@@ -175,8 +175,3 @@ So that I can [achieve some goal]
 *Minutes approved by: [Names]*  
 *Distribution: All team members via Discord and GitHub Wiki*
 
-## Attachments
-- [SRS Template Document]
-- [User Story Format Example]
-- [Coding Standards Draft]
-- [JSDoc Configuration Guide]
