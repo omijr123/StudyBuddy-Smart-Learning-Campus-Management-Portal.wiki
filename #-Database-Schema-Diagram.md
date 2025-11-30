@@ -14,12 +14,3 @@ Edit mode: **Markdown**
 
 ---
 
-Attach files by dragging & dropping, selecting or pasting them.
-
----
-
-**Edit message**
-
-Added database schema diagram image with proper markdown formatting and descriptive caption.
-
-Save page
