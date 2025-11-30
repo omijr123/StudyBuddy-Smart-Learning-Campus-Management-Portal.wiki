@@ -412,14 +412,6 @@ StudyBuddy/
 - **Technical Lead**: Mohammad Asif Mahmud
 - **Design Lead**: Jablay Noor Rahman
 
-### Quick Links
-- [📋 Project Requirements](#)
-- [🎨 Design System](#)
-- [🔧 API Documentation](#)
-- [🐛 Bug Reports](#)
-- [📊 Progress Dashboard](#)
-
----
 
 <div align="center">
 
