@@ -55,11 +55,11 @@ StudyBuddy is a comprehensive **Smart Campus Learning Management Portal** design
 
 | Role | Name | Student ID | Responsibilities |
 |------|------|------------|------------------|
-| **Project Manager & Full Stack Developer** | Prithviraj Chowdhury | 2254901001 | System Architecture & Backend |
+| **Project Manager & Full Stack Developer** | Jablay Noor Rahman | 2254901093 | System Architecture & Backend |
 | **Backend Developer** | Mohammad Asif Mahmud | 2254901005 | Database & API Development |
 | **Full Stack Developer** | Md Nafees Imtiaz | 2254901007 | Integration & Testing |
 | **Frontend Developer** | Gazi Mohammad Abrar Zawad | 2254901049 | UI/UX Implementation |
-| **UI/UX Designer** | Jablay Noor Rahman | 2254901093 | Interface Design & User Experience |
+| **UI/UX Designer** | Prithviraj Chowdhury | 2254901101 | Interface Design & User Experience |
 
 ---
 
