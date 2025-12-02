@@ -405,12 +405,11 @@ StudyBuddy/
 ### Technical Support
 - **Documentation**: [GitHub Wiki](#)
 - **Issue Tracking**: [GitHub Issues](#)
-- **Email**: studybuddy-support@edu.org
 
 ### Team Coordination
-- **Project Manager**: Prithviraj Chowdhury
+- **Project Manager**: Jablay Noor Rahman
 - **Technical Lead**: Mohammad Asif Mahmud
-- **Design Lead**: Jablay Noor Rahman
+- **Design Lead**: Prithviraj Chowdhury
 
 
 <div align="center">
