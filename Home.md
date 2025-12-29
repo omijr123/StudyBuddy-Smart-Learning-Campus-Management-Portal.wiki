@@ -407,9 +407,13 @@ StudyBuddy/
 - **Issue Tracking**: [GitHub Issues](#)
 
 ### Team Coordination
-- **Project Manager**: Jablay Noor Rahman
-- **Technical Lead**: Mohammad Asif Mahmud
-- **Design Lead**: Prithviraj Chowdhury
+- **Project Lead**: Prithviraj Chowdhury
+- **Architectural pattern design and implementation**: Prithviraj Chowdhury, Nafees Imtiaz
+- **Documentation Tools selection**: Jablay Noor Rahman, Gazi Mohammad Abrar Zawad
+- **Testing tools selection**: Jablay Noor Rahman, Gazi Mohammad Abrar Zawad
+- **Coding Standards**: Nafees Imtiaz, Prithviraj Chowdhury
+- **UI diagrams and schema design**: Mohammad Asif Mahmud
+- **Design Lead**: Nafees Imtiaz, Mohammad Asif Mahmud
 
 
 <div align="center">
